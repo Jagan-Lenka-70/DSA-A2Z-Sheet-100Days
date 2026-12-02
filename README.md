@@ -135,6 +135,7 @@
 | [0409-longest-palindrome](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0881-boats-to-save-people) |
 ## Divide and Conquer
 |  |
@@ -204,6 +205,7 @@
 | [0344-reverse-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0409-longest-palindrome) |
+| [0649-dota2-senate](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0649-dota2-senate) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2810-faulty-keyboard](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2810-faulty-keyboard) |
@@ -346,6 +348,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0649-dota2-senate) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Boyer–Moore Majority Vote Algorithm
