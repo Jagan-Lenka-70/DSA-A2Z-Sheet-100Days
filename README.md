@@ -44,6 +44,7 @@
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2540-minimum-common-value](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2540-minimum-common-value) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2660-determine-the-winner-of-a-bowling-game) |
+| [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 | [2784-check-if-array-is-good](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2784-check-if-array-is-good) |
 | [3525-find-x-value-of-array-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -234,6 +235,7 @@
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -345,6 +347,7 @@
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0387-first-unique-character-in-a-string) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -356,14 +359,17 @@
 | [0295-find-median-from-data-stream](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Ordered Set
 |  |
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Design
 |  |
 | ------- |
