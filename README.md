@@ -38,6 +38,7 @@
 | [0881-boats-to-save-people](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0881-boats-to-save-people) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1004-max-consecutive-ones-iii) |
+| [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -60,6 +61,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0409-longest-palindrome) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0992-subarrays-with-k-different-integers) |
+| [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -137,6 +139,7 @@
 | [0605-can-place-flowers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0881-boats-to-save-people) |
+| [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -156,6 +159,7 @@
 | [0324-wiggle-sort-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0324-wiggle-sort-ii) |
 | [0455-assign-cookies](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0455-assign-cookies) |
 | [0881-boats-to-save-people](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0881-boats-to-save-people) |
+| [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 | [2784-check-if-array-is-good](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2784-check-if-array-is-good) |
 ## Quickselect
 |  |
@@ -325,6 +329,7 @@
 | [0169-majority-element](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0992-subarrays-with-k-different-integers) |
+| [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 ## Simulation
 |  |
 | ------- |
@@ -361,6 +366,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2762-continuous-subarrays](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2762-continuous-subarrays) |
 ## Ordered Set
