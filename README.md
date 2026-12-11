@@ -16,6 +16,7 @@
 | [0075-sort-colors](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0075-sort-colors) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -82,6 +83,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0101-symmetric-tree) |
+| [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
 | [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
@@ -90,6 +92,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0835-image-overlap](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0835-image-overlap) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Dynamic Programming
@@ -123,6 +126,7 @@
 | [0100-same-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0101-symmetric-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0543-diameter-of-binary-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0543-diameter-of-binary-tree) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
 | [0814-binary-tree-pruning](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0814-binary-tree-pruning) |
@@ -419,4 +423,8 @@
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
 | [3310-remove-methods-from-project](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3310-remove-methods-from-project) |
+## Union-Find
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 <!---LeetCode Topics End-->
