@@ -33,6 +33,7 @@
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0446-arithmetic-slices-ii-subsequence) |
 | [0455-assign-cookies](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0485-max-consecutive-ones) |
+| [0518-coin-change-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0518-coin-change-ii) |
 | [0605-can-place-flowers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0643-maximum-average-subarray-i) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
@@ -113,6 +114,7 @@
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0416-partition-equal-subset-sum) |
 | [0446-arithmetic-slices-ii-subsequence](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0446-arithmetic-slices-ii-subsequence) |
+| [0518-coin-change-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0518-coin-change-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Tree
@@ -194,6 +196,7 @@
 | ------- |
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -377,6 +380,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0518-coin-change-ii) |
 ## Queue
 |  |
 | ------- |
