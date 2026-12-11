@@ -21,6 +21,7 @@
 | [0152-maximum-product-subarray](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0169-majority-element) |
+| [0200-number-of-islands](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0287-find-the-duplicate-number) |
@@ -86,6 +87,7 @@
 | [0101-symmetric-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0101-symmetric-tree) |
 | [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0133-clone-graph) |
+| [0200-number-of-islands](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
 | [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
@@ -95,6 +97,7 @@
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0835-image-overlap) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Dynamic Programming
@@ -130,6 +133,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0133-clone-graph](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0133-clone-graph) |
+| [0200-number-of-islands](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0200-number-of-islands) |
 | [0543-diameter-of-binary-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0543-diameter-of-binary-tree) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
 | [0814-binary-tree-pruning](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0814-binary-tree-pruning) |
@@ -431,4 +435,5 @@
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
+| [0200-number-of-islands](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
