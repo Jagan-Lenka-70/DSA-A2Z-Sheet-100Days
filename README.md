@@ -84,6 +84,7 @@
 | [0101-symmetric-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0101-symmetric-tree) |
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
+| [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
 | [3310-remove-methods-from-project](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -125,6 +126,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0543-diameter-of-binary-tree) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
 | [0814-binary-tree-pruning](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0814-binary-tree-pruning) |
+| [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
 | [3310-remove-methods-from-project](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
@@ -415,5 +417,6 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
 | [3310-remove-methods-from-project](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3310-remove-methods-from-project) |
 <!---LeetCode Topics End-->
