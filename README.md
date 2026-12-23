@@ -6,6 +6,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0016-3sum-closest) |
@@ -60,6 +61,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0076-minimum-window-substring) |
 | [0133-clone-graph](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0133-clone-graph) |
