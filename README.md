@@ -44,6 +44,7 @@
 | [0835-image-overlap](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0835-image-overlap) |
 | [0881-boats-to-save-people](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0881-boats-to-save-people) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1004-max-consecutive-ones-iii) |
 | [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -96,6 +97,7 @@
 | [0322-coin-change](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0322-coin-change) |
 | [0690-employee-importance](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0690-employee-importance) |
 | [0841-keys-and-rooms](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0994-rotting-oranges) |
 | [3310-remove-methods-from-project](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Matrix
@@ -104,6 +106,7 @@
 | [0130-surrounded-regions](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0835-image-overlap) |
+| [0994-rotting-oranges](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0994-rotting-oranges) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Dynamic Programming
 |  |
