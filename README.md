@@ -77,6 +77,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0992-subarrays-with-k-different-integers) |
 | [1054-distant-barcodes](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1054-distant-barcodes) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2540-minimum-common-value](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2540-minimum-common-value) |
@@ -249,6 +250,7 @@
 | [0409-longest-palindrome](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0409-longest-palindrome) |
 | [0649-dota2-senate](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/0649-dota2-senate) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2810-faulty-keyboard](https://github.com/Jagan-Lenka-70/DSA-A2Z-Sheet-100Days/tree/master/2810-faulty-keyboard) |
 ## Stack
